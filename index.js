@@ -76,7 +76,7 @@ async function fastifyMongodb (fastify, options) {
 }
 
 module.exports = fp(fastifyMongodb, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/mongodb'
 })
 module.exports.default = fastifyMongodb
